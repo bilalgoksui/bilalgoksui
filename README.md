@@ -9,12 +9,15 @@ Currently leading software at an online education company, working on a CRM plat
 ## Skills
 
 - **Languages**: Python, JavaScript, SQL
-- **Backend**: Django, Django REST Framework, FastAPI, Flask, Celery, Django Channels, REST, WebSocket, SSE
+- **Backend**: Django, Django REST Framework, FastAPI, Flask, REST, WebSocket, SSE
+- **Async and real-time**: Celery (workers, Beat scheduling), Django Channels (ASGI), Redis pub/sub
+- **Servers**: Nginx, Gunicorn, Uvicorn, Caddy, systemd, Linux (Ubuntu)
 - **Frontend**: React, MUI, Tailwind CSS
 - **Data**: PostgreSQL, Redis, Firestore, MS SQL Server, FAISS
 - **AWS**: EC2, RDS, ElastiCache, S3, SES, IAM, IAM Identity Center, Systems Manager (SSM), Secrets Manager, CloudWatch, SNS, GuardDuty, CloudTrail, Lightsail
-- **Platforms**: AWS, Firebase (Hosting, Auth, Firestore, Functions, Storage), Vercel, Cloudflare (DNS, proxy, Zero Trust), Google Cloud
-- **DevOps**: Docker, Docker Compose, Nginx, Caddy, Gunicorn, Linux, GitHub Actions (OIDC deploys)
+- **Google Cloud and Firebase**: Cloud Functions, Cloud Scheduler jobs, Secret Manager, Firebase Hosting, Auth, Firestore, Storage, Admin SDK
+- **Vercel and Cloudflare**: Vercel deploy pipeline and environment secrets; Cloudflare DNS, proxy and Zero Trust
+- **CI/CD**: GitHub Actions (tests, OIDC deploys over SSM), Docker, Docker Compose, test and production environments
 - **Observability**: Prometheus, Grafana, Loki, Alertmanager, CloudWatch alarms
 - **AI and LLM**: OpenAI API (chat, function calling, streaming, embeddings), Whisper, ElevenLabs, SpeechAce, D-ID (avatar video, agents), Avaturn (3D avatars), Rhubarb lip-sync
 - **AI coding tools**: Claude Code, Cursor, Codex, MCP integrations, agent workflows
