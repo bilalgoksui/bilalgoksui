@@ -1,15 +1,39 @@
-GWB
+# Bilal Göksu
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/bilal-göksu-849b6122b) 
+Lead Software Engineer in Istanbul. I build and run products end to end: backend, cloud infrastructure and LLM-based features.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![DjangoREST](https://img.shields.io/badge/DJANGO-REST-ff1709?style=for-the-badge&logo=django&logoColor=white&color=ff1709&labelColor=gray) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Sever-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=Selenium&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white) ![Confluence](https://img.shields.io/badge/confluence-%23172BF4.svg?style=for-the-badge&logo=confluence&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-streak-stats.herokuapp.com/?user=bilalgoksui&theme=radical&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=bilalgoksui&theme=radical&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+Currently leading software at an online education company, working on a CRM platform, an AI speaking tutor and a WhatsApp campaign automation product.
 
----
-[![](https://visitcount.itsvg.in/api?id=bilalgoksui&icon=0&color=0)](https://visitcount.itsvg.in)
+[LinkedIn](https://www.linkedin.com/in/bilal-goksu/) · bilalgoksu6@gmail.com
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Skills
+
+- **Languages**: Python, JavaScript, SQL
+- **Backend**: Django, Django REST Framework, FastAPI, Flask, REST, WebSocket, SSE
+- **Async and real-time**: Celery (workers, Beat scheduling), Django Channels (ASGI), Redis pub/sub
+- **Servers**: Nginx, Gunicorn, Uvicorn, Caddy, systemd, Linux (Ubuntu)
+- **Frontend**: React, MUI, Tailwind CSS
+- **Data**: PostgreSQL, Redis, Firestore, MS SQL Server, FAISS
+- **AWS**: EC2, RDS, ElastiCache, S3, SES, IAM, IAM Identity Center, Systems Manager (SSM), Secrets Manager, CloudWatch, SNS, GuardDuty, CloudTrail, Lightsail
+- **Google Cloud and Firebase**: Cloud Functions, Cloud Scheduler jobs, Secret Manager, Firebase Hosting, Auth, Firestore, Storage, Admin SDK
+- **Vercel and Cloudflare**: Vercel deploy pipeline and environment secrets; Cloudflare DNS, proxy and Zero Trust
+- **CI/CD**: GitHub Actions (tests, OIDC deploys over SSM), Docker, Docker Compose, test and production environments
+- **Command line**: AWS CLI, Firebase CLI, gcloud, GitHub CLI, Cloudflare CLI, Bash, SSH
+- **Observability**: Prometheus, Grafana, Loki, Alertmanager, CloudWatch alarms
+- **AI and LLM**: OpenAI API (chat, function calling, streaming, embeddings), Whisper, ElevenLabs, SpeechAce, D-ID (avatar video, agents), Avaturn (3D avatars), Rhubarb lip-sync
+- **AI coding tools**: Claude Code, Cursor, Codex, MCP integrations, agent workflows
+- **Payments**: PayTR, Stripe, iyzico
+- **Integrations**: Zoom, Meta Conversions API, WhatsApp Cloud API, Flodesk, ActiveCampaign, ClickFunnels, Mandrill, Hyros, SMS gateways
+- **Tools**: Git, GitHub, Jira, Trello, Slack, Postman, Swagger
+- **Ways of working**: Scrum, Kanban, code review, system design, technical leadership
+
+## Side projects
+
+Small, free macOS menu bar utilities written in Swift: see [MacHub](https://github.com/bilalgoksui/MacHub).
+
+## Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=bilalgoksui&theme=dark&hide_border=true" />
+  <img src="https://streak-stats.demolab.com/?user=bilalgoksui&theme=default&hide_border=true" alt="GitHub contribution streak" />
+</picture>
