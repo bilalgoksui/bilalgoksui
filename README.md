@@ -8,11 +8,19 @@ Currently leading software at an online education company, working on a CRM plat
 
 ## Skills
 
-- **Backend**: Python, Django, Django REST Framework, FastAPI, PostgreSQL, Redis, Celery, WebSocket
-- **Frontend**: TypeScript, React, Next.js
-- **Cloud and DevOps**: AWS, Docker, GitHub Actions, Firebase, Vercel, Cloudflare, Prometheus, Grafana
-- **AI**: OpenAI API, function calling, streaming, speech (Whisper, ElevenLabs), retrieval, guardrails and evals
-- **AI-assisted engineering**: Claude Code, MCP integrations, agent workflows
+- **Languages**: Python, TypeScript, JavaScript, SQL
+- **Backend**: Django, Django REST Framework, FastAPI, Flask, Node.js, Celery, Django Channels, BullMQ, REST, WebSocket, SSE
+- **Frontend**: React, Next.js, Vite, MUI, Tailwind CSS, three.js
+- **Data**: PostgreSQL, Redis, Firestore, MS SQL Server, Drizzle ORM, FAISS
+- **AWS**: EC2, RDS, ElastiCache, S3, IAM, IAM Identity Center, Systems Manager, Secrets Manager, CloudWatch, SNS, GuardDuty, CloudTrail, Lightsail
+- **DevOps**: Docker, Docker Compose, Nginx, Caddy, Gunicorn, Linux, GitHub Actions (OIDC deploys)
+- **Platforms**: Firebase (Hosting, Auth, Firestore, Functions, Storage), Vercel, Cloudflare (DNS, proxy, Zero Trust), Google Cloud
+- **Observability**: Prometheus, Grafana, Loki, Alertmanager, CloudWatch alarms
+- **AI and LLM**: OpenAI API (chat, function calling, streaming, embeddings), Whisper, ElevenLabs, SpeechAce, D-ID, Rhubarb lip-sync
+- **AI coding tools**: Claude Code, Cursor, Codex, MCP integrations, agent workflows
+- **Payments**: PayTR, Stripe, iyzico
+- **Integrations**: WhatsApp Cloud API, Zoom, Mandrill, Flodesk, ActiveCampaign, ClickFunnels, Meta Conversions API, Hyros, SMS gateways
+- **Ways of working**: Scrum, Jira, code review, system design, technical leadership
 
 ## Side projects
 
