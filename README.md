@@ -16,7 +16,7 @@ Currently leading software at an online education company, working on a CRM plat
 - **Platforms**: AWS, Firebase (Hosting, Auth, Firestore, Functions, Storage), Vercel, Cloudflare (DNS, proxy, Zero Trust), Google Cloud
 - **DevOps**: Docker, Docker Compose, Nginx, Caddy, Gunicorn, Linux, GitHub Actions (OIDC deploys)
 - **Observability**: Prometheus, Grafana, Loki, Alertmanager, CloudWatch alarms
-- **AI and LLM**: OpenAI API (chat, function calling, streaming, embeddings), Whisper, ElevenLabs, SpeechAce, D-ID (avatar video, agents), Rhubarb lip-sync
+- **AI and LLM**: OpenAI API (chat, function calling, streaming, embeddings), Whisper, ElevenLabs, SpeechAce, D-ID (avatar video, agents), Avaturn (3D avatars), Rhubarb lip-sync
 - **AI coding tools**: Claude Code, Cursor, Codex, MCP integrations, agent workflows
 - **Payments**: PayTR, Stripe, iyzico
 - **Integrations**: Zoom, Meta Conversions API, WhatsApp Cloud API, Flodesk, ActiveCampaign, ClickFunnels, Mandrill, Hyros, SMS gateways
