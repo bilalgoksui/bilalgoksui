@@ -18,6 +18,7 @@ Currently leading software at an online education company, working on a CRM plat
 - **Google Cloud and Firebase**: Cloud Functions, Cloud Scheduler jobs, Secret Manager, Firebase Hosting, Auth, Firestore, Storage, Admin SDK
 - **Vercel and Cloudflare**: Vercel deploy pipeline and environment secrets; Cloudflare DNS, proxy and Zero Trust
 - **CI/CD**: GitHub Actions (tests, OIDC deploys over SSM), Docker, Docker Compose, test and production environments
+- **Command line**: AWS CLI, Firebase CLI, gcloud, GitHub CLI, Cloudflare CLI, Bash, SSH
 - **Observability**: Prometheus, Grafana, Loki, Alertmanager, CloudWatch alarms
 - **AI and LLM**: OpenAI API (chat, function calling, streaming, embeddings), Whisper, ElevenLabs, SpeechAce, D-ID (avatar video, agents), Avaturn (3D avatars), Rhubarb lip-sync
 - **AI coding tools**: Claude Code, Cursor, Codex, MCP integrations, agent workflows
