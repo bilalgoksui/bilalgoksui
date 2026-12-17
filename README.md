@@ -23,3 +23,10 @@ Lead Software Engineer at Meta İngilizce since 2024, where I set up the softwar
 ## Side projects
 
 A set of small, free macOS menu bar utilities (Swift), built with AI-assisted development: see [MacHub](https://github.com/bilalgoksui/MacHub).
+
+## Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=bilalgoksui&theme=dark&hide_border=true" />
+  <img src="https://streak-stats.demolab.com/?user=bilalgoksui&theme=default&hide_border=true" alt="GitHub contribution streak" />
+</picture>
