@@ -8,19 +8,20 @@ Currently leading software at an online education company, working on a CRM plat
 
 ## Skills
 
-- **Languages**: Python, TypeScript, JavaScript, SQL
-- **Backend**: Django, Django REST Framework, FastAPI, Flask, Node.js, Celery, Django Channels, BullMQ, REST, WebSocket, SSE
-- **Frontend**: React, Next.js, Vite, MUI, Tailwind CSS, three.js
-- **Data**: PostgreSQL, Redis, Firestore, MS SQL Server, Drizzle ORM, FAISS
-- **AWS**: EC2, RDS, ElastiCache, S3, IAM, IAM Identity Center, Systems Manager, Secrets Manager, CloudWatch, SNS, GuardDuty, CloudTrail, Lightsail
+- **Languages**: Python, JavaScript, SQL
+- **Backend**: Django, Django REST Framework, FastAPI, Flask, Celery, Django Channels, REST, WebSocket, SSE
+- **Frontend**: React, MUI, Tailwind CSS
+- **Data**: PostgreSQL, Redis, Firestore, MS SQL Server, FAISS
+- **AWS**: EC2, RDS, ElastiCache, S3, SES, IAM, IAM Identity Center, Systems Manager (SSM), Secrets Manager, CloudWatch, SNS, GuardDuty, CloudTrail, Lightsail
+- **Platforms**: AWS, Firebase (Hosting, Auth, Firestore, Functions, Storage), Vercel, Cloudflare (DNS, proxy, Zero Trust), Google Cloud
 - **DevOps**: Docker, Docker Compose, Nginx, Caddy, Gunicorn, Linux, GitHub Actions (OIDC deploys)
-- **Platforms**: Firebase (Hosting, Auth, Firestore, Functions, Storage), Vercel, Cloudflare (DNS, proxy, Zero Trust), Google Cloud
 - **Observability**: Prometheus, Grafana, Loki, Alertmanager, CloudWatch alarms
-- **AI and LLM**: OpenAI API (chat, function calling, streaming, embeddings), Whisper, ElevenLabs, SpeechAce, D-ID, Rhubarb lip-sync
+- **AI and LLM**: OpenAI API (chat, function calling, streaming, embeddings), Whisper, ElevenLabs, SpeechAce, D-ID (avatar video, agents), Rhubarb lip-sync
 - **AI coding tools**: Claude Code, Cursor, Codex, MCP integrations, agent workflows
 - **Payments**: PayTR, Stripe, iyzico
-- **Integrations**: WhatsApp Cloud API, Zoom, Mandrill, Flodesk, ActiveCampaign, ClickFunnels, Meta Conversions API, Hyros, SMS gateways
-- **Ways of working**: Scrum, Jira, code review, system design, technical leadership
+- **Integrations**: Zoom, Meta Conversions API, WhatsApp Cloud API, Flodesk, ActiveCampaign, ClickFunnels, Mandrill, Hyros, SMS gateways
+- **Tools**: Git, GitHub, Jira, Trello, Slack, Postman, Swagger
+- **Ways of working**: Scrum, Kanban, code review, system design, technical leadership
 
 ## Side projects
 
