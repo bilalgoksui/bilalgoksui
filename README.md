@@ -1,15 +1,25 @@
-GWB
+# Bilal Göksu
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/bilal-göksu-849b6122b) 
+Lead Software Engineer in Istanbul. I build and run products end to end: backend, cloud infrastructure, and LLM-based features.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![DjangoREST](https://img.shields.io/badge/DJANGO-REST-ff1709?style=for-the-badge&logo=django&logoColor=white&color=ff1709&labelColor=gray) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Sever-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=Selenium&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white) ![Confluence](https://img.shields.io/badge/confluence-%23172BF4.svg?style=for-the-badge&logo=confluence&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-streak-stats.herokuapp.com/?user=bilalgoksui&theme=radical&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=bilalgoksui&theme=radical&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+[LinkedIn](https://www.linkedin.com/in/bilal-goksu/) · bilalgoksu6@gmail.com
 
----
-[![](https://visitcount.itsvg.in/api?id=bilalgoksui&icon=0&color=0)](https://visitcount.itsvg.in)
+## What I do
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+- **Backend and system design**: Python, Django, Django REST Framework, FastAPI, PostgreSQL, Redis, Celery, WebSocket.
+- **Cloud and DevOps**: AWS (EC2, RDS, ElastiCache, S3, IAM, SSM), Docker, GitHub Actions with OIDC deploys, Prometheus and Grafana.
+- **AI products**: OpenAI API, function calling, streaming, speech (Whisper, ElevenLabs), retrieval, guardrails and evals.
+- **AI-assisted engineering**: Claude Code, MCP integrations, agent runbooks and approval gates for production work.
+
+## Current work (private repositories)
+
+Lead Software Engineer at Meta İngilizce since 2024, where I set up the software function and led a four-person team:
+
+- An in-house sales, CRM and LMS platform (Django, ~75K lines of Python, 470 API routes) serving 228K customers.
+- An AI speaking tutor with a real-time 3D avatar, speech recognition and pronunciation scoring.
+- A WhatsApp AI sales assistant with a tool-calling agent, built from idea to production in five weeks.
+- The AWS, CI/CD, monitoring and security setup behind all of them, for two companies in parallel.
+
+## Side projects
+
+A set of small, free macOS menu bar utilities (Swift), built with AI-assisted development: see [MacHub](https://github.com/bilalgoksui/MacHub).
