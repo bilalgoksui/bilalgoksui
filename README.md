@@ -17,7 +17,7 @@ Lead Software Engineer at Meta İngilizce since 2024, where I set up the softwar
 
 - An in-house sales, CRM and LMS platform (Django, ~75K lines of Python, 470 API routes) serving 228K customers.
 - An AI speaking tutor with a real-time 3D avatar, speech recognition and pronunciation scoring.
-- A WhatsApp AI sales assistant with a tool-calling agent, built from idea to production in five weeks.
+- A WhatsApp conversational CRM and campaign automation platform (segments, scenarios, campaigns, live inbox with human takeover, webinar funnel) driven by a tool-calling AI agent, built from idea to production in five weeks.
 - The AWS, CI/CD, monitoring and security setup behind all of them, for two companies in parallel.
 
 ## Side projects
